@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-22T15:00:09.757Z",
+  "generatedAt": "2026-12-07T06:21:29.016Z",
   "summary": {
     "laws": 2,
     "articles": 16,
@@ -35,7 +35,7 @@
       "source": "Câu lạc bộ Khoa học Hành chính",
       "seoTitle": "Thành phố Hồ Chí Minh quyết tâm xây dựng thành phố không ma",
       "seoDescription": "Thành phố Hồ Chí Minh xác định xây dựng thành phố không ma túy vào năm 2030 là mục tiêu trọng tâm, đòi hỏi sự vào cuộc quyết liệt của cả hệ thống chính trị",
-      "views": 2,
+      "views": 5,
       "publishedAt": "2026-11-22T13:43:56.818Z"
     },
     {
@@ -63,7 +63,7 @@
       "source": "Câu lạc bộ Khoa học Hành chính",
       "seoTitle": "Tăng cường trách nhiệm người đứng đầu, quyết liệt chuyển hóa",
       "seoDescription": "Không để địa bàn phức tạp về ma túy kéo dài; không khoán trắng nhiệm vụ phòng, chống ma túy cho lực lượng Công an.",
-      "views": 0,
+      "views": 1,
       "publishedAt": "2026-11-22T13:43:56.772Z"
     },
     {
@@ -91,7 +91,7 @@
       "source": "Câu lạc bộ Khoa học Hành chính",
       "seoTitle": "Thành phố Hồ Chí Minh đưa nghệ thuật vào tuyên truyền phòng,",
       "seoDescription": "Tuyên truyền bằng hình thức gần gũi, dễ tiếp nhận để mỗi người chủ động nhận diện, phòng tránh và nói không với ma túy",
-      "views": 0,
+      "views": 1,
       "publishedAt": "2026-11-22T13:43:56.726Z"
     },
     {
@@ -197,7 +197,7 @@
       "source": "Câu lạc bộ Khoa học Hành chính",
       "seoTitle": "Kỹ năng từ chối ma túy: bản lĩnh trước cám dỗ, chủ động bảo",
       "seoDescription": "Biết nhận diện nguy cơ, kiên quyết từ chối và tìm kiếm sự hỗ trợ là những kỹ năng cần thiết để chủ động phòng tránh ma túy.",
-      "views": 8,
+      "views": 10,
       "publishedAt": "2026-11-22T12:58:46.573Z"
     },
     {
@@ -1317,133 +1317,131 @@
   ],
   "statistics": [
     {
-      "id": "stp-mwrxvbx0857b58",
-      "key": "TK-PCMT-TPHCM-2026-06",
-      "label": "Thống kê công tác phòng, chống ma túy 6 tháng đầu năm 2026",
-      "scope": "Toàn Thành phố Hồ Chí Minh",
-      "note": "Số liệu tổng hợp giả định phục vụ thử nghiệm chức năng quản lý, báo cáo và trực quan hóa dữ liệu trên Chuyên trang điện tử về phòng, chống ma túy Thành phố Hồ Chí Minh. Các chỉ số được xây dựng theo nhóm công tác phòng ngừa, đấu tranh với tội phạm ma túy, quản lý người sử dụng trái phép chất ma túy, cai nghiện và tuyên truyền cộng đồng. Không sử dụng thay thế số liệu báo cáo chính thức của cơ quan chức năng.",
+      "id": "stp-mxcvphw6fc78f8",
+      "key": "HCM_PCMD_2026_6T",
+      "label": "Kết quả phòng, chống ma túy 6 tháng đầu năm 2026",
+      "scope": "TP. Hồ Chí Minh",
+      "note": "Số liệu cập nhật đến cuối tháng 6/2026, chưa có báo cáo tổng kết năm.",
       "sourceType": "reported",
       "verified": false,
       "items": [
         {
           "key": "metric-1",
-          "label": "Số vụ án ma túy được phát hiện",
-          "value": 1250,
-          "unit": "vụ"
+          "label": "Bệnh nhân điều trị Methadone",
+          "value": 2783,
+          "unit": "người"
         },
         {
           "key": "metric-2",
-          "label": "Số đối tượng bị phát hiện, xử lý",
-          "value": 2180,
+          "label": "Cơ sở điều trị Methadone",
+          "value": 30,
+          "unit": "cơ sở"
+        }
+      ]
+    },
+    {
+      "id": "stp-mxcvoj7ed5f379",
+      "key": "HCM_PCMD_2025",
+      "label": "Kết quả phòng, chống ma túy năm 2025",
+      "scope": "TP. Hồ Chí Minh",
+      "note": "Theo Báo cáo số 78/BC-BCĐ ngày 06/03/2026.",
+      "sourceType": "reported",
+      "verified": false,
+      "items": [
+        {
+          "key": "metric-1",
+          "label": "Người nghiện ma túy đang quản lý",
+          "value": 18432,
+          "unit": "người"
+        },
+        {
+          "key": "metric-2",
+          "label": "Người sử dụng trái phép chất ma túy",
+          "value": 8471,
           "unit": "người"
         },
         {
           "key": "metric-3",
-          "label": "Số vụ mua bán trái phép chất ma túy",
-          "value": 680,
-          "unit": "vụ"
+          "label": "Người được quản lý sau cai",
+          "value": 3948,
+          "unit": "người"
         },
         {
           "key": "metric-4",
-          "label": "Số vụ tàng trữ trái phép chất ma túy",
-          "value": 390,
-          "unit": "vụ"
+          "label": "Người tại cơ sở cai nghiện",
+          "value": 7263,
+          "unit": "người"
         },
         {
           "key": "metric-5",
-          "label": "Số vụ vận chuyển trái phép chất ma túy",
-          "value": 120,
-          "unit": "vụ"
+          "label": "Người cai nghiện bắt buộc",
+          "value": 4537,
+          "unit": "người"
         },
         {
           "key": "metric-6",
-          "label": "Số vụ tổ chức, chứa chấp sử dụng trái phép chất ma túy",
-          "value": 60,
+          "label": "Người cai nghiện tự nguyện",
+          "value": 748,
+          "unit": "người"
+        }
+      ]
+    },
+    {
+      "id": "stp-mxcvnlmn78c44f",
+      "key": "HCM_PCMD_2024",
+      "label": "Kết quả phòng, chống ma túy năm 2024",
+      "scope": "TP. Hồ Chí Minh",
+      "note": "Theo Báo cáo số 56/BC-UBND ngày 14/02/2025",
+      "sourceType": "reported",
+      "verified": false,
+      "items": [
+        {
+          "key": "metric-1",
+          "label": "Vụ phạm tội ma túy được phát hiện",
+          "value": 3482,
           "unit": "vụ"
         },
         {
+          "key": "metric-2",
+          "label": "Đối tượng phạm tội ma túy",
+          "value": 8996,
+          "unit": "đối tượng"
+        },
+        {
+          "key": "metric-3",
+          "label": "Người nghiện ma túy đang quản lý",
+          "value": 23549,
+          "unit": "người"
+        },
+        {
+          "key": "metric-4",
+          "label": "Người sử dụng trái phép chất ma túy",
+          "value": 4319,
+          "unit": "người"
+        },
+        {
+          "key": "metric-5",
+          "label": "Người được xác định tình trạng nghiện",
+          "value": 8500,
+          "unit": "người"
+        },
+        {
+          "key": "metric-6",
+          "label": "Bệnh nhân điều trị Methadone",
+          "value": 3785,
+          "unit": "người"
+        },
+        {
           "key": "metric-7",
-          "label": "Tang vật ma túy các loại bị thu giữ",
-          "value": 850,
-          "unit": "kg"
-        },
-        {
-          "key": "metric-8",
-          "label": "Số người sử dụng trái phép chất ma túy được quản lý",
-          "value": 12500,
-          "unit": "người"
-        },
-        {
-          "key": "metric-9",
-          "label": "Số người tham gia cai nghiện ma túy",
-          "value": 3200,
-          "unit": "người"
-        },
-        {
-          "key": "metric-10",
-          "label": "Số người hoàn thành chương trình cai nghiện",
-          "value": 950,
-          "unit": "người"
-        },
-        {
-          "key": "metric-11",
-          "label": "Số cơ sở điều trị Methadone đang hoạt động",
-          "value": 35,
-          "unit": "cơ sở"
-        },
-        {
-          "key": "metric-12",
-          "label": "Số người đang điều trị Methadone",
-          "value": 6800,
-          "unit": "người"
-        },
-        {
-          "key": "metric-13",
-          "label": "Số buổi tuyên truyền phòng, chống ma túy",
-          "value": 1850,
+          "label": "Buổi tuyên truyền phòng, chống ma túy",
+          "value": 1095,
           "unit": "buổi"
         },
         {
-          "key": "metric-14",
-          "label": "Số lượt người tham gia tuyên truyền",
-          "value": 185000,
+          "key": "metric-8",
+          "label": "Lượt người tham gia tuyên truyền",
+          "value": 276000,
           "unit": "lượt người"
-        },
-        {
-          "key": "metric-15",
-          "label": "Số trường học tổ chức hoạt động tuyên truyền",
-          "value": 420,
-          "unit": "trường"
-        },
-        {
-          "key": "metric-16",
-          "label": "Số tin, bài truyền thông về phòng, chống ma túy",
-          "value": 560,
-          "unit": "tin, bài"
-        },
-        {
-          "key": "metric-17",
-          "label": "Số mô hình khu dân cư tham gia phòng, chống ma túy",
-          "value": 310,
-          "unit": "mô hình"
-        },
-        {
-          "key": "metric-18",
-          "label": "Số địa bàn được tổ chức chuyển hóa về ma túy",
-          "value": 85,
-          "unit": "địa bàn"
-        },
-        {
-          "key": "metric-19",
-          "label": "Số người được tư vấn, hỗ trợ phòng ngừa ma túy",
-          "value": 24500,
-          "unit": "lượt người"
-        },
-        {
-          "key": "metric-20",
-          "label": "Số tin báo, tố giác về tội phạm ma túy được tiếp nhận",
-          "value": 780,
-          "unit": "tin"
         }
       ]
     }
